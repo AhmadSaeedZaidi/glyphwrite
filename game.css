@@ -1,0 +1,54 @@
+/* node_modules/@fontsource/cinzel/latin-700.css */
+@font-face {
+  font-family: "Cinzel";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url("./assets/cinzel-latin-700-normal-OANOFTBI.woff2") format("woff2"), url("./assets/cinzel-latin-700-normal-3TEUQPFT.woff") format("woff");
+}
+
+/* node_modules/@fontsource/cinzel/latin-400.css */
+@font-face {
+  font-family: "Cinzel";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url("./assets/cinzel-latin-400-normal-UOO5EBMZ.woff2") format("woff2"), url("./assets/cinzel-latin-400-normal-WGMQC4BP.woff") format("woff");
+}
+
+/* node_modules/@fontsource/eb-garamond/latin-400.css */
+@font-face {
+  font-family: "EB Garamond";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url("./assets/eb-garamond-latin-400-normal-Y34LPGEO.woff2") format("woff2"), url("./assets/eb-garamond-latin-400-normal-I3CRRUSS.woff") format("woff");
+}
+
+/* node_modules/@fontsource/eb-garamond/latin-400-italic.css */
+@font-face {
+  font-family: "EB Garamond";
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src: url("./assets/eb-garamond-latin-400-italic-ZHTPCYXT.woff2") format("woff2"), url("./assets/eb-garamond-latin-400-italic-WGYRP7QN.woff") format("woff");
+}
+
+/* node_modules/@fontsource/eb-garamond/latin-500.css */
+@font-face {
+  font-family: "EB Garamond";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url("./assets/eb-garamond-latin-500-normal-VOIIZYS4.woff2") format("woff2"), url("./assets/eb-garamond-latin-500-normal-ZZBYCLD4.woff") format("woff");
+}
+
+/* node_modules/@fontsource/eb-garamond/latin-700.css */
+@font-face {
+  font-family: "EB Garamond";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url("./assets/eb-garamond-latin-700-normal-J2H3APOD.woff2") format("woff2"), url("./assets/eb-garamond-latin-700-normal-75GDBEZD.woff") format("woff");
+}
+/*# sourceMappingURL=game.css.map */

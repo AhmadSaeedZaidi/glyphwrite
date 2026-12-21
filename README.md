@@ -49,11 +49,11 @@ real game bundle replaces it, with the same layout, as soon as it is integrated.
 | | |
 |---|---|
 | Version | 0.9.0 |
-| Built | 2026-12-21T18:26:31.134Z |
+| Built | 2026-12-21T18:56:08.847Z |
 | Obfuscator | javascript-obfuscator 4.2.2 (profile: `standard`) |
-| Bundle before obfuscation | 1250 bytes |
-| Bundle after obfuscation | 4410 bytes |
-| `game.js` SHA-256 | `5297360d75d8e2109dfa1e03dde3006b5e4f7c19785c08810d71f69d145b9341` |
+| Bundle before obfuscation | 531443 bytes |
+| Bundle after obfuscation | 853921 bytes |
+| `game.js` SHA-256 | `21696b428b480f6dcdc5bec7ab95ddc4632643b40b07544820ee82861d64865f` |
 | Source maps | none |
 
 ## Run it locally

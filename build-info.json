@@ -1,7 +1,7 @@
 {
   "name": "glyphwright-inkfall",
   "version": "0.9.0",
-  "builtAt": "2026-12-21T18:26:31.134Z",
+  "builtAt": "2026-12-21T18:56:08.847Z",
   "obfuscated": true,
   "obfuscator": {
     "name": "javascript-obfuscator",
@@ -11,9 +11,9 @@
   },
   "bundle": {
     "entry": "game.js",
-    "rawBytes": 1250,
-    "rawSha256": "7cf662aff777efb118f2a510648a314dfd87317c9ee46be0a9c7f552ed5c4ef9",
-    "obfuscatedBytes": 4410,
-    "sha256": "5297360d75d8e2109dfa1e03dde3006b5e4f7c19785c08810d71f69d145b9341"
+    "rawBytes": 531443,
+    "rawSha256": "32fb01d9b2ef57d603b6e342964591a1df2a213a28930d73e28b65ae2370ed50",
+    "obfuscatedBytes": 853921,
+    "sha256": "21696b428b480f6dcdc5bec7ab95ddc4632643b40b07544820ee82861d64865f"
   }
 }
