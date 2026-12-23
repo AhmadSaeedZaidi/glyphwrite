@@ -6,9 +6,6 @@
 
 ## :warning: This code is obfuscated on purpose
 
-**The readable source is private.** Glyphwrite Inkfall is still in active
-development and the owner does not want the game cloned yet.
-
 What is published here is the web build as it ships, passed through a JavaScript
 obfuscator ([`javascript-obfuscator`](https://github.com/javascript-obfuscator/javascript-obfuscator))
 before it is released:
@@ -18,20 +15,25 @@ before it is released:
 - control flow is lightly flattened.
 
 There are **no source maps, no TypeScript sources, no tests and no build scripts**
-in this repository. Please don't open issues asking for the readable source — it
-will not be published while the game is unfinished. Bug reports and feedback
+in this repository.
+
+The game is also playable at <https://rolaficus.tech/glyphwrite/>, and that site
+serves the **readable** build: the owner traded obfuscation for frame time on the
+live site, because the obfuscated bundle cost about five times the frame work of
+the source and dropped frames in heavy fights. The readable code is therefore not
+secret — it is one request away from the play URL. This repository keeps the
+obfuscated artifact as the published build of record. Bug reports and feedback
 about *playing* the game are very welcome.
 
 ---
 
 ## Build status
 
-The full game is not wired up yet. Until integration lands, the bundle in this
-repository is the **pipeline smoke-test bundle** produced by the same
-build → obfuscate pipeline the game will ship through: `index.html` is the
-"build pending" page and `game.js` is a small obfuscated script used to verify
-that the pipeline, the local server and the trailer capture work end to end. The
-real game bundle replaces it, with the same layout, as soon as it is integrated.
+This is the shipped game. A run is five main fights plus three optional combat
+rooms, with cardinal doors, a revealing minimap and safe backtracking; four spell
+cards follow each of the first four main fights, and every card rolls a rarity.
+Rooms start on their own about a second after entry, and holding Shift slows
+combat at an ink cost.
 
 ## What's in this repository
 
@@ -49,11 +51,11 @@ real game bundle replaces it, with the same layout, as soon as it is integrated.
 | | |
 |---|---|
 | Version | 0.9.0 |
-| Built | 2026-12-23T08:01:18.084Z |
+| Built | 2026-12-23T13:56:20.265Z |
 | Obfuscator | javascript-obfuscator 4.2.2 (profile: `standard`) |
-| Bundle before obfuscation | 565958 bytes |
-| Bundle after obfuscation | 901196 bytes |
-| `game.js` SHA-256 | `18ded8512c1e5fc4e1b9ca364fcb0fd81b7d2daf619653a081ce6be218e1ff14` |
+| Bundle before obfuscation | 673908 bytes |
+| Bundle after obfuscation | 1060685 bytes |
+| `game.js` SHA-256 | `84e8e66107dec5a6d1d5798728e916200877038b0698aa3801be0fb9f873a552` |
 | Source maps | none |
 
 ## Run it locally
@@ -84,11 +86,11 @@ head -c 120 game.js
 
 ## A note on the obfuscation
 
-Obfuscation is **not** a security guarantee, and it is not meant as one. It is
-here so that the readable, commented source stays private while the game is
-unfinished; a determined reader can still reverse-engineer the bundle. If you
-find something genuinely broken in the game, or want to share a cool spell or
-route you found, open an issue — just please don't paste decompiled code.
+Obfuscation is **not** a security guarantee, and it is not meant as one. It keeps
+the artifact in this repository hard to read; it does not hide the game, which is
+playable in readable form at the link at the top of this page. If you find
+something genuinely broken in the game, or want to share a cool spell or route
+you found, open an issue — just please don't paste decompiled code.
 
 ## Feedback
 
