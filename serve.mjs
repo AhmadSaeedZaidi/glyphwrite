@@ -54,6 +54,6 @@ http.createServer((req, res) => {
   }
 }).on('error', (err) => { console.error('Server error: ' + err.message); process.exit(1); })
   .listen(port, host, () => {
-    console.log('Glyphwright Inkfall (obfuscated web build) -> http://' + host + ':' + port + '/');
+    console.log('Glyphwrite Inkfall (obfuscated web build) -> http://' + host + ':' + port + '/');
     console.log('Ctrl+C to stop');
   });

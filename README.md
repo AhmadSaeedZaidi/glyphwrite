@@ -1,4 +1,4 @@
-# Glyphwright Inkfall — web build
+# Glyphwrite Inkfall — web build
 
 **Play:** <https://rolaficus.tech/glyphwrite/>
 
@@ -6,7 +6,7 @@
 
 ## :warning: This code is obfuscated on purpose
 
-**The readable source is private.** Glyphwright Inkfall is still in active
+**The readable source is private.** Glyphwrite Inkfall is still in active
 development and the owner does not want the game cloned yet.
 
 What is published here is the web build as it ships, passed through a JavaScript
@@ -49,11 +49,11 @@ real game bundle replaces it, with the same layout, as soon as it is integrated.
 | | |
 |---|---|
 | Version | 0.9.0 |
-| Built | 2026-12-21T20:54:36.762Z |
+| Built | 2026-12-23T08:01:18.084Z |
 | Obfuscator | javascript-obfuscator 4.2.2 (profile: `standard`) |
-| Bundle before obfuscation | 563321 bytes |
-| Bundle after obfuscation | 892191 bytes |
-| `game.js` SHA-256 | `a56bba65cdddf41902c3e88c3b691271e12006b8817f0b04422c13c8e1710486` |
+| Bundle before obfuscation | 565958 bytes |
+| Bundle after obfuscation | 901196 bytes |
+| `game.js` SHA-256 | `18ded8512c1e5fc4e1b9ca364fcb0fd81b7d2daf619653a081ce6be218e1ff14` |
 | Source maps | none |
 
 ## Run it locally
